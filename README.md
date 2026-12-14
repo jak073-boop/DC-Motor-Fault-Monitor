@@ -27,7 +27,9 @@ My project is an on-device fault monitor for a drive DC motor. This is also appl
 
 Full demo video (4 min): normal run, both faults at both speeds, the repeat tests and the stall failure case: [docs/media/demo.mp4](docs/media/demo.mp4)
 
-<!-- To play the full demo inline on GitHub: edit this README on github.com, drag docs/media/demo.mp4 into the editor here, and GitHub will insert a video link. -->
+<!-- To play the full demo inline on GitHub: edit this README on github.com, drag docs/media/demo.mp4 into the editor here, and G
+
+itHub will insert a video link. -->
 
 ## Application and System
 
