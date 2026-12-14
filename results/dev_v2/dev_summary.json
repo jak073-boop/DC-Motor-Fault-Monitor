@@ -1,0 +1,87 @@
+{
+ "windows": 2743,
+ "runs": 51,
+ "windows_per_class": {
+  "normal": 880,
+  "mech": 873,
+  "elec": 990
+ },
+ "runs_per_class": {
+  "normal": 16,
+  "mech": 17,
+  "elec": 18
+ },
+ "acc_int8": 0.951877506379876,
+ "bal_acc_int8": 0.9522874796070674,
+ "acc_float": 0.9507838133430551,
+ "int8_vs_float_agree": 0.995989792198323,
+ "bal_acc_rule_conventional": 0.42311517234197654,
+ "bal_acc_rule_tree": 0.7698904856121351,
+ "bal_acc_int8_mount1_hi": 0.9460606060606062,
+ "bal_acc_int8_mount1_lo": 0.9484848484848484,
+ "bal_acc_int8_mount2_hi": 0.9878787878787879,
+ "bal_acc_int8_mount2_lo": 0.9436301155888785,
+ "bal_acc_int8_hi": 0.9575757575757576,
+ "bal_acc_conv_hi": 0.46709956709956707,
+ "bal_acc_tree_hi": 0.8183982683982683,
+ "bal_acc_int8_lo": 0.9480228514654745,
+ "bal_acc_conv_lo": 0.389110227962687,
+ "bal_acc_tree_lo": 0.732735552243749,
+ "final_train_acc_int8": 0.999270871308786,
+ "params": 531,
+ "auc": {
+  "mech": 0.9961283544970628,
+  "elec": 0.9926691328573816
+ },
+ "confusion_int8_rows_true_cols_pred": [
+  [
+   812,
+   30,
+   38
+  ],
+  [
+   6,
+   864,
+   3
+  ],
+  [
+   46,
+   9,
+   935
+  ]
+ ],
+ "confusion_conventional": [
+  [
+   170,
+   236,
+   474
+  ],
+  [
+   23,
+   294,
+   556
+  ],
+  [
+   148,
+   110,
+   732
+  ]
+ ],
+ "confusion_tree": [
+  [
+   558,
+   23,
+   299
+  ],
+  [
+   28,
+   812,
+   33
+  ],
+  [
+   233,
+   19,
+   738
+  ]
+ ]
+}
