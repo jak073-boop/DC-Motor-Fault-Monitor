@@ -27,6 +27,8 @@ My project is an on-device fault monitor for a drive DC motor. This is also appl
 
 Full demo video (4 min): normal run, both faults at both speeds, the repeat tests and the stall failure case: 
 
+https://youtu.be/cqpGNHOwnkA
+
 ## Application and System
 
 When a fault is detected, XIAO stops the motor for a mechanical fault or slows it for an electrical fault.
