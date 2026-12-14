@@ -25,11 +25,7 @@ My project is an on-device fault monitor for a drive DC motor. This is also appl
 | <img src="docs/media/stop_mech.gif" width="260"> | <img src="docs/media/slow_elec.gif" width="260"> |
 | Trial 6 (hi): box slid to FIRM, the screwdriver rubs the wheel. 3 windows in a row classified mech with p ≥ 0.90 → red LED, motor off, latched. Logged delay after the rub: 1.85 s. | Trial 8 (hi): J1a and J1b pulled, 8.3 Ω now in series with the motor. Gate passes after 3 elec windows → blue LED, duty capped at 40%, latched. Logged delay after the fault: 2.36 s. |
 
-Full demo video (4 min): normal run, both faults at both speeds, the repeat tests and the stall failure case: [docs/media/demo.mp4](docs/media/demo.mp4)
-
-<!-- To play the full demo inline on GitHub: edit this README on github.com, drag docs/media/demo.mp4 into the editor here, and G
-
-itHub will insert a video link. -->
+Full demo video (4 min): normal run, both faults at both speeds, the repeat tests and the stall failure case: 
 
 ## Application and System
 
